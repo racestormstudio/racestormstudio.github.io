@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Race Storm Studio | High-Octane Mobile Gaming</title>
+  
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Welcome to Race Storm Studio. We design and build immersive, action-packed mobile games including stunt bike racers, transformation robot combats, and soccer shootouts. Available on Google Play and Amazon Appstore.">
+  <meta name="keywords" content="Race Storm Studio, mobile games, android games, stunt bike racer, formula car stunts, robot transformation, soccer strike, mobile game developer">
+  <meta name="author" content="Race Storm Studio">
+  
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Race Storm Studio | High-Octane Mobile Gaming">
+  <meta property="og:description" content="Discover extreme stunt racing, epic robot combats, and sports simulators by Race Storm Studio. Available now on Android.">
+  <meta property="og:image" content="assets/bike_stunt.png">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Floating Navigation Bar -->
+  <header>
+    <div class="nav-container">
+      <a href="index.html" class="logo" id="navLogo">
+        Race Storm <span>Studio</span>
+      </a>
+      <nav>
+        <ul>
+          <li><a href="#games" class="active" id="navLinkGames">Games</a></li>
+          <li><a href="#about" id="navLinkAbout">About</a></li>
+          <li><a href="#contact" id="navLinkContact">Contact</a></li>
+          <li><a href="privacy.html" id="navLinkPrivacy">Privacy Policy</a></li>
+          <li><a href="app-ads.txt" target="_blank" id="navLinkAds">app-ads.txt</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h1>Crafting <span>High-Octane</span> Mobile Games</h1>
+    <p>We push the limits of mobile devices with heart-pounding stunt racers, futuristic combat simulators, and addictive casual games designed to keep you on the edge of your seat.</p>
+    <div class="cta-buttons">
+      <a href="#games" class="btn btn-primary" id="heroCtaExplore">
+        <svg style="width: 20px; height: 20px; fill: currentColor;" viewBox="0 0 24 24">
+          <path d="M21 6H3c-1.1 0-2 .9-2 2v8c0 1.1.9 2 2 2h18c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2zm-10 7H8v3H6v-3H3v-2h3V8h2v3h3v2zm4.5 2c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5zm4-3c-.83 0-1.5-.67-1.5-1.5S18.67 9 19.5 9s1.5.67 1.5 1.5-.67 1.5-1.5 1.5z"/>
+        </svg>
+        Explore Games
+      </a>
+      <a href="https://play.google.com/store/apps/developer?id=Race+Storm+Studio" target="_blank" class="btn btn-secondary" id="heroCtaStores">
+        Developer Stores
+      </a>
+    </div>
+  </section>
+
+  <!-- Games Section -->
+  <section id="games" class="games-section">
+    <div class="section-header">
+      <h2>Our Game Catalog</h2>
+      <p>Check out our live titles on Google Play and Amazon Appstore, or preview upcoming releases</p>
+    </div>
+
+    <!-- Category Filter Tabs -->
+    <div class="filter-tabs">
+      <button class="filter-btn active" data-filter="all" id="btnFilterAll">All Games</button>
+      <button class="filter-btn" data-filter="racing" id="btnFilterRacing">Racing & Simulators</button>
+      <button class="filter-btn" data-filter="action" id="btnFilterAction">Action & Robots</button>
+      <button class="filter-btn" data-filter="sports" id="btnFilterSports">Sports & Casual</button>
+      <button class="filter-btn" data-filter="soon" id="btnFilterSoon">Coming Soon to Play Store</button>
+    </div>
+
+    <!-- Games Grid -->
+    <div class="games-grid">
+      
+      <!-- Game 1: City Stunt Bike Racer 3D -->
+      <div class="game-card" data-category="racing" id="cardBikeRacer">
+        <div class="game-banner" style="background-image: url('assets/bike_stunt.png');">
+          <span class="game-genre">Racing</span>
+        </div>
+        <div class="game-card-content">
+          <h3>City Stunt Bike Racer 3D</h3>
+          <p>Conquer dangerous city tracks, perform extreme vertical ramp jumps, and ride high-performance stunt bikes through skyscraper trails.</p>
+          <div class="game-badge-container">
+            <span class="store-badge badge-playstore">Google Play</span>
+            <span class="store-badge badge-amazon">Amazon Appstore</span>
+          </div>
+          <div class="game-links">
+            <a href="https://play.google.com/store/apps/developer?id=Race+Storm+Studio" target="_blank" class="link-btn primary-link" id="linkBikePlaystore">Google Play</a>
+            <a href="https://www.amazon.com/s?i=mobile-apps&rh=p_4%3ARace%2BStorm%2BStudio" target="_blank" class="link-btn" id="linkBikeAmazon">Amazon</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Game 2: Incredible Football Strike -->
+      <div class="game-card" data-category="sports" id="cardFootballStrike">
+        <div class="game-banner" style="background-image: url('assets/football_strike.png');">
+          <span class="game-genre">Sports</span>
+        </div>
+        <div class="game-card-content">
+          <h3>Incredible Football Strike</h3>
+          <p>Master your kicking skills, score stunning free kicks, and defeat rival goalkeepers in real-time arcade soccer shootouts.</p>
+          <div class="game-badge-container">
+            <span class="store-badge badge-playstore">Google Play</span>
+            <span class="store-badge badge-amazon">Amazon Appstore</span>
+          </div>
+          <div class="game-links">
+            <a href="https://play.google.com/store/apps/developer?id=Race+Storm+Studio" target="_blank" class="link-btn primary-link" id="linkFootballPlaystore">Google Play</a>
+            <a href="https://www.amazon.com/s?i=mobile-apps&rh=p_4%3ARace%2BStorm%2BStudio" target="_blank" class="link-btn" id="linkFootballAmazon">Amazon</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Game 3: Air Robot Transform Battle -->
+      <div class="game-card" data-category="action" id="cardAirRobot">
+        <div class="game-banner" style="background-image: url('assets/robot_battle.png');">
+          <span class="game-genre">Action</span>
+        </div>
+        <div class="game-card-content">
+          <h3>Air Robot Transform Battle</h3>
+          <p>Embark on epic futuristic warfare. Transform into an armored robotic warrior or a supersonic fighter jet to save the metropolis from alien invaders.</p>
+          <div class="game-badge-container">
+            <span class="store-badge badge-playstore">Google Play</span>
+          </div>
+          <div class="game-links">
+            <a href="https://play.google.com/store/apps/developer?id=Race+Storm+Studio" target="_blank" class="link-btn primary-link" style="grid-column: span 2;" id="linkAirRobotPlaystore">Download on Google Play</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Game 4: Transforming Dragon Robot VS J -->
+      <div class="game-card" data-category="action" id="cardDragonRobot">
+        <div class="game-banner" style="background: linear-gradient(135deg, #7b2cbf, #10141e); position: relative;">
+          <span class="game-genre">Action</span>
+          <!-- Abstract Game Art Placeholder with CSS -->
+          <div style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); text-align: center; color: var(--accent-cyan); font-size: 3rem; font-family: var(--font-display); font-weight: 800; opacity: 0.3;">
+            DRAGON VS
+          </div>
+        </div>
+        <div class="game-card-content">
+          <h3>Transforming Dragon Robot VS J</h3>
+          <p>Unleash dragon fire, transform into a heavy metal combat warrior, and fight intense boss battles on city streets.</p>
+          <div class="game-badge-container">
+            <span class="store-badge badge-playstore">Google Play</span>
+          </div>
+          <div class="game-links">
+            <a href="https://play.google.com/store/apps/developer?id=Race+Storm+Studio" target="_blank" class="link-btn primary-link" style="grid-column: span 2;" id="linkDragonPlaystore">Download on Google Play</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Game 5: Car stunt racing Formula cars -->
+      <div class="game-card" data-category="racing" id="cardFormulaCars">
+        <div class="game-banner" style="background: linear-gradient(135deg, #00f2fe, #10141e); position: relative;">
+          <span class="game-genre">Racing</span>
+          <div style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); text-align: center; color: var(--accent-purple); font-size: 3rem; font-family: var(--font-display); font-weight: 800; opacity: 0.3;">
+            FORMULA
+          </div>
+        </div>
+        <div class="game-card-content">
+          <h3>Car Stunt Racing Formula Cars</h3>
+          <p>Race mega-ramp tracks, steer heavy formula cars at extreme speeds, and perform gravity-defying tricks to claim the championship trophy.</p>
+          <div class="game-badge-container">
+            <span class="store-badge badge-playstore">Google Play</span>
+          </div>
+          <div class="game-links">
+            <a href="https://play.google.com/store/apps/developer?id=Race+Storm+Studio" target="_blank" class="link-btn primary-link" style="grid-column: span 2;" id="linkFormulaPlaystore">Download on Google Play</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Game 6: Box Cars Racing Game -->
+      <div class="game-card" data-category="racing" id="cardBoxCars">
+        <div class="game-banner" style="background: linear-gradient(135deg, #4facfe, #10141e); position: relative;">
+          <span class="game-genre">Racing</span>
+          <div style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); text-align: center; color: var(--accent-cyan); font-size: 3rem; font-family: var(--font-display); font-weight: 800; opacity: 0.3;">
+            BOX CARS
+          </div>
+        </div>
+        <div class="game-card-content">
+          <h3>Box Cars Racing Game</h3>
+          <p>Navigate low-poly blocky tracks in retro arcade boxcars. Compete against smart AI drivers in retro-inspired racing environments.</p>
+          <div class="game-badge-container">
+            <span class="store-badge badge-playstore">Google Play</span>
+          </div>
+          <div class="game-links">
+            <a href="https://play.google.com/store/apps/developer?id=Race+Storm+Studio" target="_blank" class="link-btn primary-link" style="grid-column: span 2;" id="linkBoxCarsPlaystore">Download on Google Play</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Game 7: Super Spider Flying Rope Hero 2025 (Amazon Live, Coming Soon to Play Store) -->
+      <div class="game-card coming-soon" data-category="action" id="cardSpiderHero">
+        <div class="game-banner" style="background: linear-gradient(135deg, #7b2cbf, #00f2fe); position: relative;">
+          <span class="game-genre">Action</span>
+          <div style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); text-align: center; color: var(--text-highlight); font-size: 3.5rem; font-family: var(--font-display); font-weight: 800; opacity: 0.2;">
+            SPIDER
+          </div>
+        </div>
+        <div class="game-card-content">
+          <h3>Super Spider Flying Rope Hero 2025</h3>
+          <p>Swing through skyscrapers, combat city gangsters with spider web powers, and fulfill hero rescue missions in an open world city.</p>
+          <div class="game-badge-container">
+            <span class="store-badge badge-amazon">Amazon Appstore</span>
+            <span class="store-badge badge-soon">Play Store Soon</span>
+          </div>
+          <div class="game-links">
+            <a href="#" class="link-btn" style="opacity: 0.5; pointer-events: none;" id="linkSpiderPlaystore">Coming Soon to Play Store</a>
+            <a href="https://www.amazon.com/s?i=mobile-apps&rh=p_4%3ARace%2BStorm%2BStudio" target="_blank" class="link-btn primary-link" id="linkSpiderAmazon">Amazon Store</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Game 8: Tuk Tuk Himalayan Journey (Amazon Live, Coming Soon to Play Store) -->
+      <div class="game-card coming-soon" data-category="racing" id="cardTukTuk">
+        <div class="game-banner" style="background: linear-gradient(135deg, #ff9900, #10141e); position: relative;">
+          <span class="game-genre">Simulation</span>
+          <div style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); text-align: center; color: var(--accent-cyan); font-size: 3.5rem; font-family: var(--font-display); font-weight: 800; opacity: 0.2;">
+            TUK TUK
+          </div>
+        </div>
+        <div class="game-card-content">
+          <h3>Tuk Tuk Himalayan Journey</h3>
+          <p>Drive traditional rickshaws on steep Himalayan cliffs, complete passenger pick-ups, and survive hazardous weather conditions.</p>
+          <div class="game-badge-container">
+            <span class="store-badge badge-amazon">Amazon Appstore</span>
+            <span class="store-badge badge-soon">Play Store Soon</span>
+          </div>
+          <div class="game-links">
+            <a href="#" class="link-btn" style="opacity: 0.5; pointer-events: none;" id="linkTukTukPlaystore">Coming Soon to Play Store</a>
+            <a href="https://www.amazon.com/s?i=mobile-apps&rh=p_4%3ARace%2BStorm%2BStudio" target="_blank" class="link-btn primary-link" id="linkTukTukAmazon">Amazon Store</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Game 9: POP It 3D - Antistress ASMR (Amazon Live, Coming Soon to Play Store) -->
+      <div class="game-card coming-soon" data-category="sports" id="cardPopIt">
+        <div class="game-banner" style="background: linear-gradient(135deg, #4facfe, #7b2cbf); position: relative;">
+          <span class="game-genre">Casual</span>
+          <div style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); text-align: center; color: var(--text-highlight); font-size: 3.5rem; font-family: var(--font-display); font-weight: 800; opacity: 0.2;">
+            POP IT
+          </div>
+        </div>
+        <div class="game-card-content">
+          <h3>POP It 3D - Antistress ASMR Game</h3>
+          <p>Unwind and relax with satisfying sensory pop toys, relaxing soundscapes, and puzzle activities designed for stress relief.</p>
+          <div class="game-badge-container">
+            <span class="store-badge badge-amazon">Amazon Appstore</span>
+            <span class="store-badge badge-soon">Play Store Soon</span>
+          </div>
+          <div class="game-links">
+            <a href="#" class="link-btn" style="opacity: 0.5; pointer-events: none;" id="linkPopItPlaystore">Coming Soon to Play Store</a>
+            <a href="https://www.amazon.com/s?i=mobile-apps&rh=p_4%3ARace%2BStorm%2BStudio" target="_blank" class="link-btn primary-link" id="linkPopItAmazon">Amazon Store</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="about-section">
+    <div class="about-container">
+      <div class="about-text">
+        <h2>About Race Storm Studio</h2>
+        <p>Race Storm Studio is a dedicated mobile game development studio focused on building high-adrenaline, action-heavy games. From fast-paced bike racing and formula car stunts on high ramps to giant transformers flying in combat, our mission is to deliver engaging, top-tier entertainment for mobile users around the world.</p>
+        <p>With games actively published on both the Google Play Store and the Amazon Appstore, we are consistently expanding our catalog and building richer graphical experiences for our players.</p>
+      </div>
+      <div class="stats-grid">
+        <div class="stat-item" id="statLiveGames">
+          <div class="stat-num">6+</div>
+          <div class="stat-lbl">Live Play Store Games</div>
+        </div>
+        <div class="stat-item" id="statAmazonGames">
+          <div class="stat-num">5+</div>
+          <div class="stat-lbl">Amazon Appstore Games</div>
+        </div>
+        <div class="stat-item" id="statDownloads">
+          <div class="stat-num">1M+</div>
+          <div class="stat-lbl">Global Downloads</div>
+        </div>
+        <div class="stat-item" id="statRating">
+          <div class="stat-num">4.2★</div>
+          <div class="stat-lbl">Average Rating</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact-section">
+    <h2>Get in Touch</h2>
+    <p>Have a question about our games, bug reports, or partnership opportunities? Drop us a line!</p>
+    
+    <form id="contactForm" class="contact-form">
+      <div class="form-group">
+        <label for="name">Your Name</label>
+        <input type="text" id="name" required placeholder="e.g. John Doe">
+      </div>
+      <div class="form-group">
+        <label for="email">Email Address</label>
+        <input type="email" id="email" required placeholder="name@example.com">
+      </div>
+      <div class="form-group">
+        <label for="message">Message</label>
+        <textarea id="message" rows="5" required placeholder="How can we help you?"></textarea>
+      </div>
+      <button type="submit" class="form-submit-btn" id="btnContactSubmit">Send Message</button>
+      <div id="successMsg" class="form-success-msg"></div>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-content">
+      <div class="footer-logo">Race Storm Studio</div>
+      <div class="footer-links">
+        <a href="#games">Games</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="app-ads.txt" target="_blank">app-ads.txt</a>
+      </div>
+      <p class="footer-copy">&copy; 2026 Race Storm Studio. All rights reserved. All trademarks are the property of their respective owners.</p>
+    </div>
+  </footer>
+
+  <!-- Script -->
+  <script src="main.js"></script>
+</body>
+</html>
